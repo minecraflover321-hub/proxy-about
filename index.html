@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PROXY | Profile</title>
+
     <style>
         :root {
             --primary-color: #00d2ff;
@@ -15,13 +16,12 @@
         body {
             margin: 0;
             font-family: 'Segoe UI', sans-serif;
-            background-color: var(--bg-color);
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
             color: white;
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
         }
 
         .container {
@@ -46,21 +46,62 @@
             object-fit: cover;
         }
 
-        h2.title { font-size: 1rem; color: #888; margin-bottom: 5px; letter-spacing: 2px; }
-        h1.main-name { font-size: 1.5rem; margin: 0 0 20px 0; color: #fff; }
-
-        .info-card {
-            background: rgba(255,255,255,0.03);
-            border-radius: 15px;
-            padding: 15px;
-            text-align: left;
-            margin-bottom: 20px;
-            border: 1px solid var(--border-color);
+        h2.title {
+            font-size: 1rem;
+            color: #888;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
         }
 
-        .info-item { margin-bottom: 12px; border-bottom: 1px dashed rgba(255,255,255,0.1); padding-bottom: 5px; }
-        .label { color: #888; font-size: 0.75rem; font-weight: bold; display: block; }
-        .value { color: #00d2ff; font-size: 0.95rem; display: block; margin-top: 2px; }
+        h1.main-name {
+            font-size: 1.5rem;
+            margin: 0 0 20px 0;
+            color: #fff;
+        }
+
+        /* 🔥 FIXED BOX DESIGN */
+        .info-card {
+            background: linear-gradient(
+                180deg,
+                rgba(255,255,255,0.06),
+                rgba(255,255,255,0.015)
+            );
+            border-radius: 18px;
+            padding: 18px 16px;
+            margin-bottom: 22px;
+            text-align: left;
+            border: 1px solid rgba(255,255,255,0.08);
+            box-shadow:
+                inset 0 0 20px rgba(0,210,255,0.05),
+                0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        .info-item {
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.07);
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .label {
+            color: #888;
+            font-size: 0.75rem;
+            font-weight: bold;
+            display: block;
+            letter-spacing: 1px;
+        }
+
+        .value {
+            color: #00d2ff;
+            font-size: 0.95rem;
+            display: block;
+            margin-top: 4px;
+        }
 
         .btn-main {
             display: block;
@@ -72,6 +113,10 @@
             font-weight: bold;
             margin-bottom: 15px;
             transition: 0.3s;
+        }
+
+        .btn-main:hover {
+            box-shadow: 0 0 15px var(--primary-color);
         }
 
         .nav-links {
@@ -88,14 +133,23 @@
             transition: 0.3s;
         }
 
-        .nav-links a:hover { color: var(--primary-color); }
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
 
-        .glitch-footer { font-size: 0.8rem; color: #444; margin-top: 20px; letter-spacing: 1px; }
+        .glitch-footer {
+            font-size: 0.8rem;
+            color: #444;
+            margin-top: 20px;
+            letter-spacing: 1px;
+        }
     </style>
 </head>
+
 <body>
 
 <div class="container">
+
     <img src="https://telegra.ph/file/your-image-link.jpg" alt="PROXY" class="profile-img">
 
     <h2 class="title">🔻💻 𝗔𝗕𝗢𝗨𝗧 ⚡</h2>
@@ -103,24 +157,28 @@
 
     <div class="info-card">
         <div class="info-item">
-            <span class="label">🕸️ 𝙏𝙀𝙇𝙀𝙂𝙍𝘼𝙈 𝙉𝘼𝙈𝙀</span>
-            <span class="value">⚡ 𝐏𝐑𝐎𝐗𝐘 𐏓𝟑 🪙</span>
+            <span class="label">🕸️ TELEGRAM NAME</span>
+            <span class="value">⚡ PROXY 𐏓𝟑 🪙</span>
         </div>
+
         <div class="info-item">
-            <span class="label">🕸️ 𝙐𝙎𝙀𝙍𝙉𝘼𝙈𝙀</span>
+            <span class="label">🕸️ USERNAME</span>
             <span class="value">🎧 @Proxyfxz</span>
         </div>
+
         <div class="info-item">
-            <span class="label">🕸️ 𝙐𝙎𝙀𝙍 𝙄𝘿</span>
+            <span class="label">🕸️ USER ID</span>
             <span class="value">🎧 8210445482</span>
         </div>
+
         <div class="info-item">
-            <span class="label">🕸️ 𝘽𝙄𝙍𝙏𝙃</span>
+            <span class="label">🕸️ BIRTH</span>
             <span class="value">🎧 24 • OCT 🕶️</span>
         </div>
+
         <div class="info-item">
-            <span class="label">🕸️ 𝙎𝙏𝙐𝘿𝙔</span>
-            <span class="value">🎧 👨‍💻 𝙀𝙣𝙜𝙞𝙣𝙚𝙚𝙧𝙞𝙣𝙜</span>
+            <span class="label">🕸️ STUDY</span>
+            <span class="value">🎧 👨‍💻 Engineering</span>
         </div>
     </div>
 
@@ -135,6 +193,7 @@
         • CODE • CREATE • DOMINATE •<br>
         Living In My Own Glitched World 👾
     </div>
+
 </div>
 
 </body>
